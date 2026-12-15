@@ -1,326 +1,295 @@
-# Product Backlog : Blog des Lauréats
+# Product Backlog: Blog des Lauréats
 
-## 1. Règles du Backlog
+## 1. Backlog Rules
 
-Ce Product Backlog s'appuie sur la [Vision
-Produit](../docs/produit/vision-produit.md), les
-[Personas](../docs/analyse/personas.md) et la note de cadrage du projet.
+This Product Backlog is based on the [Product
+Vision](../docs/produit/vision-produit.md), [Personas](../docs/analyse/personas.md),
+and the project framing note.
 
-### 1.1 Format des User Stories
+### 1.1 User Story Format
 
-Chaque User Story suit le format :
+Each User Story follows this format:
 
-> En tant que **\[persona\]**, je veux **\[action ou fonctionnalité\]**
-> afin de **\[bénéfice attendu\]**.
+> As a **[persona]**, I want **[action or feature]** so that
+> **[expected benefit]**.
 
-### 1.2 Critères INVEST
+### 1.2 INVEST Criteria
 
-Les User Stories doivent respecter les critères INVEST :
+User Stories must meet the INVEST criteria:
 
--   **I --- Indépendante :** elle doit pouvoir être réalisée sans
-    dépendance inutile envers une autre User Story.
--   **N --- Négociable :** ses détails peuvent être discutés et précisés
-    avec le Product Owner.
--   **V --- Valeur :** elle apporte une valeur identifiable à
-    l'utilisateur ou au produit.
--   **E --- Estimable :** l'équipe doit pouvoir évaluer l'effort
-    nécessaire à sa réalisation.
--   **S --- Small (Petite) :** elle doit être suffisamment limitée pour
-    être réalisée dans un Sprint.
--   **T --- Testable :** son résultat doit pouvoir être vérifié à l'aide
-    de critères d'acceptation.
+- **I — Independent:** It can be completed without an unnecessary
+  dependency on another User Story.
+- **N — Negotiable:** Its details can be discussed and clarified with
+  the Product Owner.
+- **V — Value:** It provides identifiable value to the user or product.
+- **E — Estimable:** The team must be able to assess the effort required
+  to complete it.
+- **S — Small:** It must be limited enough to complete within a Sprint.
+- **T — Testable:** Its result can be verified using acceptance criteria.
 
-### 1.3 Estimation en Story Points
+### 1.3 Story Point Estimation
 
-Chaque User Story est estimée relativement à sa complexité, à l'effort
-et aux incertitudes qu'elle représente. L'équipe utilise les valeurs de
-Fibonacci suivantes : **1, 2, 3, 5 et 8**.
+Each User Story is estimated relatively based on its complexity, effort,
+and uncertainties. The team uses the following Fibonacci values:
+**1, 2, 3, 5, and 8**.
 
-Les Story Points ne représentent pas une durée en heures ou en jours.
+Story Points do not represent a duration in hours or days.
 
-### 1.4 Priorisation MoSCoW
+### 1.4 MoSCoW Prioritization
 
--   **Must Have :** fonctionnalité indispensable à la première version
-    du produit.
--   **Should Have :** fonctionnalité importante, mais qui peut être
-    réalisée après les éléments indispensables.
--   **Could Have :** amélioration souhaitable si la capacité de l'équipe
-    le permet.
--   **Won't Have :** fonctionnalité exclue du périmètre de la version
-    actuelle.
+- **Must Have:** Essential functionality for the first version of the
+  product.
+- **Should Have:** Important functionality that can be implemented after
+  the essential elements.
+- **Could Have:** A desirable improvement if the team's capacity allows.
+- **Won't Have:** Functionality excluded from the current version's
+  scope.
 
 ------------------------------------------------------------------------
 
-## 2. Grands Blocs (Epics)
+## 2. Major Blocks (Epics)
 
-### Epic 1 --- Lecture & Recherche
+### Epic 1 — Reading & Search
 
-Regroupe les fonctionnalités permettant aux visiteurs de découvrir,
-consulter et retrouver facilement les articles : accueil, lecture
-complète, catégories, tags et recherche.
+Groups the features that allow visitors to discover, browse, and easily
+find articles: homepage, full article view, categories, tags, and search.
 
-### Epic 2 --- Auteurs & Profils
+### Epic 2 — Authors & Profiles
 
-Regroupe les fonctionnalités liées aux lauréats : inscription ou accès
-au compte, connexion, modification du profil et consultation de
-l'annuaire.
+Groups the features related to laureates: registration or account access,
+login, profile editing, and directory browsing.
 
-### Epic 3 --- Rédaction & Modération
+### Epic 3 — Writing & Moderation
 
-Regroupe les fonctionnalités permettant aux lauréats de rédiger et
-modifier leurs articles, puis de les soumettre à un processus de
-validation avant publication.
+Groups the features that allow laureates to write and edit their articles
+and then submit them through a validation process before publication.
 
-### Epic 4 --- Administration, Rôles & API
+### Epic 4 — Administration, Roles & API
 
-Regroupe les fonctionnalités d'administration du blog : gestion des
-catégories et des tags, gestion des rôles et permissions avec les
-mécanismes Laravel, ainsi que l'accès aux données par une API JSON.
+Groups the blog administration features: category and tag management,
+role and permission management using Laravel mechanisms, and access to
+data through a JSON API.
 
 ------------------------------------------------------------------------
 
-## 3. Liste des User Stories (priorisation MoSCoW)
+## 3. User Story List (MoSCoW prioritization)
 
-### 3.1 Must Have --- Indispensable
+### 3.1 Must Have — Essential
 
-Ces fonctionnalités constituent le socle de la première version du Blog
-des Lauréats.
+These features form the foundation of the first version of the Blog des
+Lauréats.
 
-#### US-01 --- Lire un article complet
+#### US-01 — Read a full article
 
--   **Epic :** Lecture & Recherche
--   **Estimation :** 2 Story Points
--   **User Story :** En tant que lecteur, je veux lire un article publié
-    dans son intégralité afin de découvrir les conseils et les
-    expériences partagés par un lauréat.
+- **Epic:** Reading & Search
+- **Estimate:** 2 Story Points
+- **User Story:** As a reader, I want to read a complete published
+  article so that I can discover advice and experiences shared by a
+  laureate.
 
-#### US-02 --- Voir les derniers articles sur l'accueil
+#### US-02 — View the latest articles on the homepage
 
--   **Epic :** Lecture & Recherche
--   **Estimation :** 3 Story Points
--   **User Story :** En tant que lecteur, je veux voir les derniers
-    articles publiés sur la page d'accueil afin de découvrir rapidement
-    les nouveautés du blog.
+- **Epic:** Reading & Search
+- **Estimate:** 3 Story Points
+- **User Story:** As a reader, I want to see the latest published articles
+  on the homepage so that I can quickly discover new blog content.
 
-#### US-03 --- Filtrer et gérer les catégories
+#### US-03 — Filter and manage categories
 
--   **Epics :** Lecture & Recherche ; Administration, Rôles & API
--   **Estimation :** 5 Story Points
--   **User Story 1 :** En tant que lecteur, je veux filtrer les articles
-    par catégorie afin de trouver rapidement les contenus qui
-    correspondent à mes centres d'intérêt.
--   **User Story 2 :** En tant qu'administrateur, je veux créer,
-    modifier et supprimer des catégories afin d'organiser les articles
-    du blog.
+- **Epics:** Reading & Search; Administration, Roles & API
+- **Estimate:** 5 Story Points
+- **User Story 1:** As a reader, I want to filter articles by category
+  so that I can quickly find content that matches my interests.
+- **User Story 2:** As an administrator, I want to create, edit, and
+  delete categories so that I can organize the blog articles.
 
-#### US-04 --- Se connecter et modifier son profil
+#### US-04 — Log in and edit a profile
 
--   **Epic :** Auteurs & Profils
--   **Estimation :** 3 Story Points
--   **User Story :** En tant que lauréat, je veux me connecter à mon
-    compte et modifier les informations de mon profil afin de présenter
-    mon parcours et mon expérience aux lecteurs.
+- **Epic:** Authors & Profiles
+- **Estimate:** 3 Story Points
+- **User Story:** As a laureate, I want to log in to my account and edit
+  my profile information so that I can present my journey and experience
+  to readers.
 
-#### US-05 --- Rédiger et modifier un article avec des tags
+#### US-05 — Write and edit an article with tags
 
--   **Epic :** Rédaction & Modération
--   **Estimation :** 5 Story Points
--   **User Story :** En tant que lauréat connecté, je veux créer et
-    modifier mes articles en leur associant des tags afin de partager
-    mon expérience et de faciliter la découverte de mes contenus.
+- **Epic:** Writing & Moderation
+- **Estimate:** 5 Story Points
+- **User Story:** As a logged-in laureate, I want to create and edit my
+  articles and associate tags with them so that I can share my experience
+  and make my content easier to discover.
 
-#### US-06 --- Gérer le cycle de validation d'un article
+#### US-06 — Manage an article's validation lifecycle
 
--   **Epic :** Rédaction & Modération
+- **Epic:** Writing & Moderation
 
--   **Estimation :** 5 Story Points
+- **Estimate:** 5 Story Points
 
--   **User Story :** En tant que lauréat, je veux enregistrer mon
-    article comme brouillon puis le soumettre à la validation afin de
-    faire examiner mon contenu avant sa publication.
+- **User Story:** As a laureate, I want to save my article as a draft and
+  then submit it for validation so that my content can be reviewed before
+  publication.
 
--   **Cycle de vie concerné :**
-    `brouillon → en attente → publié → archivé`.
+- **Lifecycle:** `draft → pending → published → archived`.
 
--   **Remarque :** le passage d'un article d'un statut à un autre doit
-    respecter les droits et les actions autorisées.
+- **Note:** Moving an article from one status to another must comply with
+  the user's rights and authorized actions.
 
-#### US-07 --- Rechercher et filtrer les articles sans recharger la page
+#### US-07 — Search and filter articles without reloading the page
 
--   **Epics :** Lecture & Recherche ; Administration, Rôles & API
--   **Estimation :** 5 Story Points
--   **User Story :** En tant que lecteur, je veux rechercher des
-    articles et affiner les résultats sans recharger la page afin de
-    trouver plus rapidement les informations qui m'intéressent.
+- **Epics:** Reading & Search; Administration, Roles & API
+- **Estimate:** 5 Story Points
+- **User Story:** As a reader, I want to search for articles and refine
+  the results without reloading the page so that I can find the
+  information I need more quickly.
 
-#### US-08 --- Modérer les articles et gérer les rôles
+#### US-08 — Moderate articles and manage roles
 
--   **Epic :** Administration, Rôles & API
--   **Estimation :** 5 Story Points
--   **User Story 1 :** En tant que modérateur, je veux consulter les
-    articles en attente et les valider ou les refuser afin de garantir
-    la qualité des contenus publiés.
--   **User Story 2 :** En tant qu'administrateur, je veux attribuer et
-    gérer les rôles et permissions des utilisateurs afin de contrôler
-    l'accès aux fonctionnalités du site.
+- **Epic:** Administration, Roles & API
+- **Estimate:** 5 Story Points
+- **User Story 1:** As a moderator, I want to review pending articles
+  and approve or reject them so that I can guarantee the quality of
+  published content.
+- **User Story 2:** As an administrator, I want to assign and manage
+  user roles and permissions so that I can control access to the site's
+  features.
 
 ------------------------------------------------------------------------
 
-### 3.2 Should Have --- Important
+### 3.2 Should Have — Important
 
-Ces fonctionnalités améliorent l'expérience du blog, mais ne bloquent
-pas la réalisation de son socle essentiel.
+These features improve the blog experience but do not prevent the
+essential foundation from being delivered.
 
-#### US-09 --- Consulter l'annuaire des lauréats
+#### US-09 — Browse the laureate directory
 
--   **Epic :** Auteurs & Profils
--   **Estimation :** 3 Story Points
--   **User Story :** En tant que lecteur, je veux consulter un annuaire
-    des lauréats et accéder à leurs profils afin de découvrir les
-    auteurs et leurs parcours.
+- **Epic:** Authors & Profiles
+- **Estimate:** 3 Story Points
+- **User Story:** As a reader, I want to browse the laureate directory
+  and access their profiles so that I can discover the authors and their
+  career paths.
 
-#### US-10 --- Afficher le temps de lecture
+#### US-10 — Display reading time
 
--   **Epic :** Lecture & Recherche
--   **Estimation :** 1 Story Point
--   **User Story :** En tant que lecteur, je veux voir une estimation du
-    temps de lecture sur chaque article afin de savoir combien de temps
-    prévoir pour le consulter.
+- **Epic:** Reading & Search
+- **Estimate:** 1 Story Point
+- **User Story:** As a reader, I want to see an estimated reading time
+  for each article so that I can determine how much time to set aside to
+  read it.
 
-#### US-11 --- Accéder aux données via une API JSON
+#### US-11 — Access data through a JSON API
 
--   **Epic :** Administration, Rôles & API
+- **Epic:** Administration, Roles & API
 
--   **Estimation :** 3 Story Points
+- **Estimate:** 3 Story Points
 
--   **User Story :** En tant que développeur d'une application cliente
-    autorisée, je veux accéder aux données du blog à travers une API
-    JSON sécurisée avec Laravel Sanctum afin de pouvoir les exploiter
-    dans une autre interface.
+- **User Story:** As a developer of an authorized client application, I
+  want to access blog data through a JSON API secured with Laravel
+  Sanctum so that I can use it in another interface.
 
--   **Périmètre technique :** endpoints versionnés sous `/api/v1/` et
-    protégés selon les besoins d'accès.
-
-------------------------------------------------------------------------
-
-### 3.3 Could Have --- Confort
-
-Cette fonctionnalité constitue une amélioration facultative qui pourra
-être ajoutée si le temps et la capacité de l'équipe le permettent.
-
-#### US-12 --- Partager un article
-
--   **Epic :** Lecture & Recherche
--   **Estimation :** 2 Story Points
--   **User Story :** En tant que lecteur, je veux partager un article à
-    l'aide de boutons de partage afin de recommander facilement un
-    contenu à d'autres personnes.
+- **Technical scope:** Versioned endpoints under `/api/v1/` and protected
+  according to access requirements.
 
 ------------------------------------------------------------------------
 
-### 3.4 Won't Have --- Hors périmètre de la version actuelle
+### 3.3 Could Have — Optional
 
-Aucune User Story n'est classée dans cette catégorie pour le moment. Les
-fonctionnalités qui ne sont pas retenues pour la version actuelle
-pourront être ajoutées à cette section après discussion et validation
-avec le Product Owner.
+This feature is an optional improvement that can be added if the team's
+time and capacity allow.
+
+#### US-12 — Share an article
+
+- **Epic:** Reading & Search
+- **Estimate:** 2 Story Points
+- **User Story:** As a reader, I want to share an article using sharing
+  buttons so that I can easily recommend content to other people.
 
 ------------------------------------------------------------------------
 
-## 4. Ordre de Priorité du Backlog
+### 3.4 Won't Have — Out of scope for the current version
 
-L'ordre ci-dessous reprend les priorités définies avec le Product Owner.
-Les User Stories Must Have sont à traiter en premier, puis les Should
-Have et enfin les Could Have.
+No User Story is currently classified in this category. Features that
+are not selected for the current version can be added to this section
+after discussion and validation with the Product Owner.
+
+------------------------------------------------------------------------
+
+## 4. Backlog Priority Order
+
+The order below reflects the priorities established with the Product
+Owner. Must Have User Stories should be addressed first, followed by
+Should Have and then Could Have.
 
   -----------------------------------------------------------------------------
-             Ordre User Story   Epic principal    Priorité         Story Points
-  ---------------- ------------ ----------------- ------------ ----------------
-                 1 US-01 ---    Lecture &         Must Have                   2
-                   Lire un      Recherche                      
-                   article                                     
-                   complet                                     
+             Backlog order  Main epic         Priority         Story Points
+  ---------------- ------- ----------------- ------------ ----------------
+                 1 US-01  Reading & Search  Must Have                   2
+                   Read a full article
 
-                 2 US-02 ---    Lecture &         Must Have                   3
-                   Voir les     Recherche                      
-                   derniers                                    
-                   articles sur                                
-                   l'accueil                                   
+                 2 US-02  Reading & Search  Must Have                   3
+                   View the latest
+                   articles on the
+                   homepage
 
-                 3 US-03 ---    Lecture &         Must Have                   5
-                   Filtrer et   Recherche /                    
-                   gérer les    Administration                 
-                   catégories                                  
+                 3 US-03  Reading & Search / Must Have                   5
+                   Filter and manage Administration
+                   categories
 
-                 4 US-04 --- Se Auteurs & Profils Must Have                   3
-                   connecter et                                
-                   modifier son                                
-                   profil                                      
+                 4 US-04  Authors & Profiles Must Have                   3
+                   Log in and edit
+                   your profile
 
-                 5 US-05 ---    Rédaction &       Must Have                   5
-                   Rédiger et   Modération                     
-                   modifier un                                 
-                   article avec                                
-                   des tags                                    
+                 5 US-05  Writing &          Must Have                   5
+                   Edit an article   Moderation
+                   with tags
 
-                 6 US-06 ---    Rédaction &       Must Have                   5
-                   Gérer le     Modération                     
-                   cycle de                                    
-                   validation                                  
-                   d'un article                                
+                 6 US-06  Writing &          Must Have                   5
+                   Manage an article Moderation
+                   validation lifecycle
 
-                 7 US-07 ---    Lecture &         Must Have                   5
-                   Rechercher   Recherche                      
-                   et filtrer                                  
-                   sans                                        
-                   recharger la                                
-                   page                                        
+                 7 US-07  Reading & Search  Must Have                   5
+                   Search and filter
+                   without reloading
+                   the page
 
-                 8 US-08 ---    Administration,   Must Have                   5
-                   Modérer les  Rôles & API                    
-                   articles et                                 
-                   gérer les                                   
-                   rôles                                       
+                 8 US-08  Administration,   Must Have                   5
+                   Moderate articles Roles & API
+                   and manage roles
 
-                 9 US-09 ---    Auteurs & Profils Should Have                 3
-                   Consulter                                   
-                   l'annuaire                                  
-                   des lauréats                                
+                 9 US-09  Authors & Profiles Should Have                 3
+                   Browse the
+                   laureate directory
 
-                10 US-10 ---    Lecture &         Should Have                 1
-                   Afficher le  Recherche                      
-                   temps de                                    
-                   lecture                                     
+                10 US-10  Reading & Search  Should Have                 1
+                   Display reading
+                   time
 
-                11 US-11 ---    Administration,   Should Have                 3
-                   Accéder aux  Rôles & API                    
-                   données via                                 
-                   l'API JSON                                  
+                11 US-11  Administration,   Should Have                 3
+                   Access data via   Roles & API
+                   the JSON API
 
-                12 US-12 ---    Lecture &         Could Have                  2
-                   Partager un  Recherche                      
-                   article                                     
+                12 US-12  Reading & Search  Could Have                  2
+                   Share an article
   -----------------------------------------------------------------------------
 
-**Total estimé : 42 Story Points.**
+**Estimated total: 42 Story Points.**
 
 ------------------------------------------------------------------------
 
-## 5. Validation avec le Product Owner
+## 5. Validation with the Product Owner
 
-Le Product Backlog initial doit être relu et validé avec le formateur,
-qui joue le rôle de Product Owner.
+The initial Product Backlog must be reviewed and validated with the
+trainer, who serves as the Product Owner.
 
-La validation doit notamment confirmer :
+Validation must confirm:
 
--   La pertinence des quatre Epics par rapport à la Vision Produit.
--   La compréhension et la valeur de chaque User Story.
--   Le respect des critères INVEST et la possibilité de définir des
-    critères d'acceptation.
--   La cohérence des estimations en Story Points avec l'équipe.
--   L'ordre des priorités MoSCoW, en particulier celui des huit User
-    Stories Must Have.
+- The relevance of the four Epics in relation to the Product Vision.
+- The understanding and value of each User Story.
+- Compliance with the INVEST criteria and the ability to define
+  acceptance criteria.
+- The consistency of Story Point estimates with the team.
+- The MoSCoW priority order, particularly the eight Must Have User
+  Stories.
 
-**Statut :** Backlog initial préparé à partir de la solution de
-référence du formateur. La validation finale des priorités et des
-estimations reste à effectuer avec le Product Owner.
+**Status:** Initial backlog prepared from the trainer's reference
+solution. Final validation of priorities and estimates remains to be
+completed with the Product Owner.
