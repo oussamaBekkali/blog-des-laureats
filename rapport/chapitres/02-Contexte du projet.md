@@ -1,5 +1,5 @@
-# Contexte du projet
+# Project Context
 
-Solicode Tanger forme des apprenants aux métiers du développement numérique. À la fin de leur parcours, les lauréats possèdent des retours d'expérience utiles pour les promotions suivantes. Le Blog des Lauréats répond au besoin de rendre ces témoignages accessibles, structurés et durables.
+Solicode Tangier trains learners for careers in digital development. By the end of their program, graduates have valuable first-hand experiences to share with future cohorts. The Blog des Lauréats meets the need to make these accounts accessible, well-organized, and lasting.
 
-Les utilisateurs concernés sont les lauréats, les apprenants, les formateurs, les recruteurs et les administrateurs du blog. Le projet doit faciliter la consultation des articles, la publication de contenus professionnels, l'accompagnement pédagogique et la gestion administrative de la plateforme.
+The users concerned are graduates, learners, instructors, recruiters, and blog administrators. The project should make it easier to browse articles, publish professional content, provide educational support, and administer the platform.

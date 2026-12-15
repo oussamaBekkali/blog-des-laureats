@@ -2,19 +2,19 @@
 marp: true
 theme: default
 paginate: true
-header: "Solicode N3 - Sprint 1 : Cadrage et Initialisation"
-footer: "Encadrant : ESSARRAJ Fouad | Solicode Tanger"
+header: "Solicode N3 - Sprint 1: Project Brief and Setup"
+footer: "Supervisor: ESSARRAJ Fouad | Solicode Tangier"
 ---
 
 <!-- _class: lead -->
 
-# Restitution du Sprint 1
+# Sprint 1 Review
 
-### Cadrage, Environnement IA et Consultation d'un Article
+### Project Brief, AI Environment, and Article Browsing
 
-- **Apprenant** : Bekkali Oussama
-- **Encadrant** : ESSARRAJ Fouad
-- **Établissement** : Solicode Tanger
-- **Domaine** : Développement Web
-- **Compétence** : Initialisation, Cadrage Scrum et Architecture 2 couches
-- **Date** : 2026-11-18
+- **Learner**: Bekkali Oussama
+- **Supervisor**: ESSARRAJ Fouad
+- **Institution**: Solicode Tangier
+- **Field**: Web Development
+- **Competency**: Project setup, Scrum planning, and two-tier architecture
+- **Date**: 2026-11-18

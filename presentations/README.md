@@ -1,20 +1,20 @@
-# Dossier des Présentations (`presentations/`)
+# Presentations Directory (`presentations/`)
 
-Ce dossier regroupe les diaporamas du projet conçus au format Marp Markdown.
+This directory contains the project slide decks created in Marp Markdown format.
 
-## 1. Rôle du dossier
+## 1. Purpose
 
-- Centraliser les présentations orales pour la soutenance globale du projet et les restitutions de chaque sprint.
-- Faciliter la modification rapide des diapositives via le format texte Markdown.
-- Permettre l'export direct en PDF ou HTML avec Marp.
+- Centralize oral presentations for the overall project defense and each sprint review.
+- Make slides easy to update using the Markdown text format.
+- Enable direct export to PDF or HTML with Marp.
 
-## 2. Contenu du dossier
+## 2. Contents
 
-- `presentation-blog.md` : Diaporama de présentation générale du projet Blog des lauréats.
-- `presentation-sprint1.md` : Diaporama de restitution du Sprint 1 (dépôt, modélisation, architecture 2 couches).
+- `presentation-blog.md`: General presentation of the Blog des Lauréats project.
+- `presentation-sprint1.md`: Sprint 1 review presentation (repository, modeling, two-tier architecture).
 
-## 3. Guide d'utilisation
+## 3. Usage Guide
 
-- Ouvrir un fichier de présentation dans votre éditeur de code.
-- Utiliser l'extension VS Code Marp pour prévisualiser les diapositives.
-- Respecter la page de garde normalisée (Apprenant, Encadrant, Établissement Solicode).
+- Open a presentation file in your code editor.
+- Use the VS Code Marp extension to preview the slides.
+- Follow the standard title-slide format (Learner, Supervisor, Solicode Institution).

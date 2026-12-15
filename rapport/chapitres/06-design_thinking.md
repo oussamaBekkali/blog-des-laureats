@@ -1,1 +1,1 @@
-# Design thinking
+# Design Thinking

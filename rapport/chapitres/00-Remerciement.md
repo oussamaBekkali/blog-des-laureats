@@ -1,13 +1,13 @@
-# Remerciement
+# Acknowledgments
 
-Je tiens à exprimer ma profonde et sincère gratitude envers toutes les personnes qui ont contribué, de près ou de loin, à l'aboutissement de ce projet de fin d'études. Ce travail n'aurait pu voir le jour sans leur précieux concours, leur engagement et leur bienveillance.
+I would like to express my deep and sincere gratitude to everyone who contributed, directly or indirectly, to the completion of this final-year project. This work would not have been possible without their invaluable assistance, commitment, and kindness.
 
-En premier lieu, j'adresse mes remerciements les plus chaleureux à M. ES-SARRAJ Fouad., mon encadrante pédagogique, dont les conseils avisés, la rigueur scientifique et la disponibilité permanente ont été des guides indispensables tout au long de la conduite de ce projet. Ses orientations méthodologiques et ses retours critiques ont considérablement enrichi la qualité de ce travail.
+First, I extend my warmest thanks to Mr. ES-SARRAJ Fouad, my academic supervisor, whose sound advice, scientific rigor, and constant availability were indispensable throughout this project. His methodological guidance and critical feedback greatly enhanced the quality of this work.
 
-Je remercie également l'ensemble du corps professoral et administratif de Solicode pour la qualité de la formation dispensée, qui m'a fourni les outils conceptuels et techniques nécessaires à la réalisation de ce projet. Chaque cours, chaque atelier pratique et chaque projet académique ont contribué à forger les compétences mobilisées dans ce mémoire.
+I also thank the entire teaching and administrative staff at Solicode for the quality of the education provided, which gave me the conceptual and technical tools needed to complete this project. Every course, practical workshop, and academic project helped build the skills applied in this report.
 
-Ma reconnaissance va également à mes camarades de promotion pour les échanges intellectuels fructueux, l'entraide permanente et le partage de connaissances qui ont caractérisé notre cohabitation académique. Ces interactions ont nourri ma réflexion et stimulé ma créativité tout au long du processus de développement.
+I am also grateful to my classmates for the fruitful intellectual discussions, ongoing mutual support, and knowledge sharing that characterized our time studying together. These interactions informed my thinking and stimulated my creativity throughout the development process.
 
-Enfin, je ne saurais clore ces remerciements sans exprimer ma profonde gratitude envers ma famille, dont le soutien moral et matériel m'a permis de mener mes études dans les meilleures conditions possibles. Leur foi en mes capacités a été le moteur de ma persévérance.
+Finally, I would like to express my deep gratitude to my family, whose moral and material support enabled me to pursue my studies under the best possible conditions. Their faith in my abilities has been the driving force behind my perseverance.
 
-Merci à tous.
+Thank you all.

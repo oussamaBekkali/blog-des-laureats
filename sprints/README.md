@@ -1,25 +1,25 @@
-# Dossier des Sprints (`sprints/`)
+# Sprints Directory (`sprints/`)
 
-Ce dossier centralise la planification et le suivi des Sprints selon la méthodologie Agile/Scrum.
-
----
-
-## 1. Rôle du dossier
-
-- Il contient le calendrier et les objectifs de chaque sprint du projet.
-- Il sert de source de vérité unique (SSOT) pour identifier le sprint actif et sa branche Git associée.
-- L'Agent IA consulte ce dossier pour vérifier sur quelle branche de travail il doit opérer.
+This directory centralizes sprint planning and tracking using the Agile/Scrum methodology.
 
 ---
 
-## 2. Règle de gouvernance des Sprints
+## 1. Purpose
 
-- Seul le concepteur (ou chef de projet) ajoute de nouveaux sprints dans la planification.
-- L'Agent IA ne doit jamais inventer de futurs sprints non validés.
-- Chaque sprint actif doit posséder sa branche Git dédiée au format .
+- It contains the schedule and objectives for each project sprint.
+- It serves as the single source of truth (SSOT) for identifying the active sprint and its associated Git branch.
+- The AI agent checks this directory to determine which working branch to use.
 
 ---
 
-## 3. Contenu du dossier
+## 2. Sprint Governance Rules
 
-- [sprints.md](./sprints.md) : Fichier de suivi de la planification des sprints.
+- Only the designer (or project manager) may add new sprints to the plan.
+- The AI agent must never invent unapproved future sprints.
+- Each active sprint must have its own Git branch in the format .
+
+---
+
+## 3. Contents
+
+- [sprints.md](./sprints.md): Sprint planning tracking file.

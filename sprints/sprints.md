@@ -1,19 +1,19 @@
-# Planification des Sprints
+# Sprint Planning
 
-Ce document enregistre les sprints du projet. Les sprints suivants seront ajoutés ultérieurement, après chaque session de planification. Pour le moment, seul le Sprint 1 est actif avec la description détaillée du sprint actuel ci-dessous.
+This document records the project sprints. Future sprints will be added after each planning session. For now, only Sprint 1 is active; its detailed description is provided below.
 
 ---
 
-## Sprint 1 : Initialisation, Cadrage & Première Fonctionnalité Laravel 12
-- **Statut** : Actif
-- **Branche Git** : 
-- **Objectif pédagogique** : Au terme de la session, l'apprenant est capable d'initialiser un dépôt distant avec GitHub CLI, d'outiller l'environnement avec un Agent IA et un catalogue de missions, de formaliser le processus de développement et le flux de travail, de cadrer le projet sous gouvernance Scrum, de modéliser le diagramme de contexte et les cas d'utilisation avec Mermaid, de gérer les tâches via le dossier , et de développer sous Laravel 12 une page de consultation détaillée d'un article selon une architecture 2 couches (Contrôleur mince -> Classe Service) avec gabarit Blade responsive et gestion de l'erreur 404.
-- **Déroulement (Vue d'ensemble du travail de la session)** :
-  - Initialiser le projet et publier sur GitHub.
-  - Outiller l'environnement avec un Agent IA et son catalogue de missions.
-  - Formaliser le flux de travail d'ingénierie.
-  - Cadrer le périmètre sous gouvernance Scrum.
-  - Modéliser le contexte et les cas d'utilisation avec Mermaid.
-  - Structurer le Product Backlog et les issues dans .
-  - Concevoir l'architecture en 2 couches (Contrôleur mince -> Classe Service).
-  - Implémenter la consultation d'un article sous Laravel 12 (gabarit Blade responsive et gestion 404).
+## Sprint 1: Setup, Project Brief, and First Laravel 12 Feature
+- **Status**: Active
+- **Git Branch**:
+- **Learning Objective**: By the end of the session, the learner can initialize a remote repository with GitHub CLI; equip the environment with an AI agent and a task catalog; formalize the development process and workflow; define the project scope under Scrum governance; model the context and use cases with Mermaid; manage tasks through the directory ; and develop a detailed article-view page in Laravel 12 using a two-tier architecture (thin controller -> service class), a responsive Blade template, and 404 error handling.
+- **Plan (Overview of the Session's Work)**:
+  - Set up the project and publish it on GitHub.
+  - Equip the environment with an AI agent and its task catalog.
+  - Formalize the engineering workflow.
+  - Define the project scope under Scrum governance.
+  - Model the context and use cases with Mermaid.
+  - Organize the Product Backlog and issues in .
+  - Design the two-tier architecture (thin controller -> service class).
+  - Implement article browsing in Laravel 12 (responsive Blade template and 404 handling).

@@ -1,20 +1,20 @@
-# Dossier du Rapport de Projet (`rapport/`)
+# Project Report Directory (`rapport/`)
 
-Ce dossier héberge le rapport technique et académique du projet Blog des lauréats.
+This directory contains the technical and academic report for the Blog des Lauréats project.
 
-## 1. Organisation modulaire
-Le rapport est découpé en chapitres indépendants dans le sous-dossier  pour faciliter la rédaction progressive :
--  : Contexte, objectifs et périmètre.
--  : Bilan des réalisations et perspectives.
+## 1. Modular Organization
+The report is divided into independent chapters in the  subdirectory to support incremental writing:
+- : Context, objectives, and scope.
+- : Summary of work completed and future directions.
 
-## 2. Compilation automatique
-Le fichier unique consolidé  est généré automatiquement à partir des chapitres à l'aide d'un script Node.js :
-- Script : 
-- Commande directe : 
-- Ou via npm : 
+## 2. Automatic Compilation
+The consolidated file  is generated automatically from the chapters using a Node.js script:
+- Script:
+- Direct command:
+- Or via npm:
 
-## 3. Guide de rédaction
-- Rédiger ou modifier les chapitres dans le sous-dossier .
-- Chaque fichier de chapitre doit commencer par son titre de niveau 1 ().
-- Lancer le script de compilation après chaque modification pour mettre à jour .
-- Respecter les règles générales : zéro tableau Markdown, liens relatifs et français professionnel.
+## 3. Writing Guide
+- Write or edit chapters in the  subdirectory.
+- Each chapter file must begin with a level-one heading ().
+- Run the compilation script after each change to update .
+- Follow the general rules: no Markdown tables, use relative links, and write in professional English.

@@ -3,19 +3,19 @@
  * BLOG DES LAUREATS - REPORT COMPILER
  * ============================================
  *
- * Fonctionnalites :
- * 1. Detecter automatiquement tous les fichiers .md
- * 2. Trier selon les numeros des fichiers
- * 3. Ajouter automatiquement les nouveaux chapitres
- * 4. Inclure les fichiers vides
- * 5. Generer automatiquement les titres
- * 6. Generer la table de matiere
- * 7. Placer Conclusion toujours a la fin
- * 8. Corriger les chemins des images
- * 9. Verifier les images manquantes
- * 10. Generer rapport-blog.md
+ * Features:
+ * 1. Automatically detect all .md files
+ * 2. Sort by file number
+ * 3. Automatically include new chapters
+ * 4. Include empty files
+ * 5. Automatically generate titles
+ * 6. Generate a table of contents
+ * 7. Always place Conclusion at the end
+ * 8. Correct image paths
+ * 9. Check for missing images
+ * 10. Generate rapport-blog.md
  *
- * Usage : node concat-chapitres.js
+ * Usage: node concat-chapitres.js
  */
 
 const fs = require("fs");
@@ -32,24 +32,24 @@ const OUTPUT_FILE = path.join(ROOT, "rapport-blog.md");
 
 console.log("\n========================================");
 console.log("       BLOG DES LAUREATS");
-console.log("       COMPILATION DU RAPPORT");
+console.log("       REPORT COMPILATION");
 console.log("========================================\n");
 
 // ============================================
-// 2. VERIFICATION DES DOSSIERS
+// 2. CHECK DIRECTORIES
 // ============================================
 
 if (!fs.existsSync(CHAPTERS_DIR)) {
-  console.error("ERREUR : dossier chapitres introuvable.");
+  console.error("ERROR: chapters directory not found.");
   process.exit(1);
 }
 
 if (!fs.existsSync(ASSETS_DIR)) {
-  console.warn("ATTENTION : dossier assets introuvable.");
+  console.warn("WARNING: assets directory not found.");
 }
 
 // ============================================
-// 3. DETECTION AUTOMATIQUE DES FICHIERS
+// 3. AUTOMATIC FILE DETECTION
 // ============================================
 
 const allFiles = fs
@@ -65,16 +65,16 @@ const allFiles = fs
   .map((entry) => entry.name);
 
 // ============================================
-// 4. FONCTIONS DE TRI
+// 4. SORTING FUNCTIONS
 // ============================================
 
-// Recuperer le numero au debut du nom
+// Get the number at the start of the filename
 function getNumber(filename) {
   const match = filename.match(/^(\d+)/);
   return match ? Number(match[1]) : Infinity;
 }
 
-// Verifier si le fichier est une conclusion
+// Check whether the file is a conclusion
 function isConclusion(filename) {
   const name = path.basename(filename, ".md");
 
@@ -92,6 +92,8 @@ function normalizeTitle(title) {
 
 function isRemovedSectionTitle(title) {
   return (
+    title === "functional branch" ||
+    title === "technical branch" ||
     title === "branche fonctionnelle" ||
     title === "branche technique" ||
     /^prototype(?:\s|$)/.test(title)
@@ -120,7 +122,7 @@ function removeExcludedSections(content) {
 
       if (heading) {
         const title = normalizeTitle(
-          heading[2].replace(/^chapitre\s+\d+\s*:\s*/i, ""),
+          heading[2].replace(/^(?:chapter|chapitre)\s+\d+\s*:\s*/i, ""),
         );
 
         if (/\b2TUP\b/i.test(heading[2]) || isRemovedSectionTitle(title)) {
@@ -141,7 +143,7 @@ function removeExcludedSections(content) {
     .trim();
 }
 
-// Trier les chapitres
+// Sort the chapters
 function sortChapters(files) {
   const conclusions = files.filter(isConclusion);
   const otherFiles = files.filter((file) => !isConclusion(file));
@@ -150,19 +152,19 @@ function sortChapters(files) {
     const numberA = getNumber(a);
     const numberB = getNumber(b);
 
-    // Trier d'abord selon les numeros
+    // Sort by number first
     if (numberA !== numberB) {
       return numberA - numberB;
     }
 
-    // Si les deux fichiers n'ont pas de numero
+    // If neither file has a number
     return a.localeCompare(b, undefined, {
       numeric: true,
       sensitivity: "base",
     });
   });
 
-  // Conclusion toujours a la fin
+  // Always place the conclusion at the end
   conclusions.sort((a, b) =>
     a.localeCompare(b, undefined, {
       numeric: true,
@@ -176,22 +178,22 @@ function sortChapters(files) {
 const files = sortChapters(allFiles);
 
 // ============================================
-// 5. GENERER UN TITRE AUTOMATIQUEMENT
+// 5. GENERATE A TITLE AUTOMATICALLY
 // ============================================
 
 function generateTitle(filename) {
   let title = path.basename(filename, ".md");
 
-  // Supprimer le numero au debut
+  // Remove the leading number
   title = title.replace(/^\d+[-_.\s]*/, "");
 
-  // Remplacer tirets et underscores par espaces
+  // Replace hyphens and underscores with spaces
   title = title.replace(/[-_]+/g, " ");
 
-  // Supprimer les espaces supplementaires
+  // Remove extra spaces
   title = title.replace(/\s+/g, " ").trim();
 
-  // Mettre la premiere lettre en majuscule
+  // Capitalize the first letter
   if (title.length > 0) {
     title = title.charAt(0).toLocaleUpperCase("fr") + title.slice(1);
   }
@@ -202,7 +204,7 @@ function generateTitle(filename) {
 function getChapterTitle(content, filename) {
   const headings = [...content.matchAll(/^#{1,6}\s+(.+?)\s*#*\s*$/gm)]
     .map((match) => match[1].trim())
-    .filter((title) => !/^Chapitre\s+\d+\s*:\s*Conclusion$/i.test(title));
+    .filter((title) => !/^(?:Chapter|Chapitre)\s+\d+\s*:\s*Conclusion$/i.test(title));
 
   return headings[0] || generateTitle(filename);
 }
@@ -220,7 +222,7 @@ function getChapterAnchor(filename, index) {
 }
 
 // ============================================
-// 6. CORRECTION DU TITRE CONCLUSION
+// 6. CORRECT THE CONCLUSION TITLE
 // ============================================
 
 function correctConclusion(content, filename) {
@@ -228,13 +230,13 @@ function correctConclusion(content, filename) {
     return content;
   }
 
-  // Remplacer les anciens titres de conclusion
+  // Replace older conclusion headings
   content = content.replace(
-    /^#{1,6}\s*(?:Chapitre\s*\d+\s*:\s*)?Conclusion\s*#*\s*$/gim,
+    /^#{1,6}\s*(?:(?:Chapter|Chapitre)\s*\d+\s*:\s*)?Conclusion\s*#*\s*$/gim,
     "# Conclusion",
   );
 
-  // Si aucun titre principal n'existe, l'ajouter
+  // Add a main heading if none exists
   if (!/^#\s+Conclusion\s*$/im.test(content)) {
     content = "# Conclusion\n\n" + content;
   }
@@ -243,7 +245,7 @@ function correctConclusion(content, filename) {
 }
 
 // ============================================
-// 7. CORRECTION ET VERIFICATION DES IMAGES
+// 7. CORRECT AND CHECK IMAGES
 // ============================================
 
 const imagesManquantes = [];
@@ -255,28 +257,28 @@ function processImages(content, filename) {
     (match, alt, originalPath) => {
       let imagePath = originalPath.trim();
 
-      // Ignorer les images externes
+      // Ignore external images
       if (/^(https?:|data:)/i.test(imagePath)) {
         return match;
       }
 
-      // Extraire le chemin sans titre optionnel
+      // Extract the path without an optional title
       imagePath = imagePath.replace(/^(<)(.*)(>)$/, "$2");
 
-      // Corriger le chemin relatif
+      // Correct the relative path
       imagePath = imagePath.replace(/^\.\.\/assets\//, "assets/");
 
-      // Supprimer les espaces non encodes
+      // Remove unencoded spaces
       const decodedPath = decodeURIComponent(imagePath.split(/[?#]/)[0]);
 
       const absolutePath = path.resolve(ROOT, decodedPath);
 
-      // Verifier l'existence
+      // Check whether the image exists
       if (fs.existsSync(absolutePath)) {
-        console.log(`  ✓ Image : ${imagePath}`);
+        console.log(`  ✓ Image: ${imagePath}`);
         imagesVerifiees++;
       } else {
-        console.warn(`  ⚠ Image introuvable : ${imagePath}`);
+        console.warn(`  ⚠ Image not found: ${imagePath}`);
 
         imagesManquantes.push({
           chapter: filename,
@@ -284,10 +286,10 @@ function processImages(content, filename) {
         });
 
         const label = alt.trim() || "Image";
-        return `> **[IMAGE À INSÉRER : ${label}]**`;
+        return `> **[IMAGE TO INSERT: ${label}]**`;
       }
 
-      // Encoder les espaces pour Markdown
+      // Encode spaces for Markdown
       const safePath = imagePath.replace(/ /g, "%20");
 
       return `![${alt}](${safePath})`;
@@ -296,19 +298,19 @@ function processImages(content, filename) {
 }
 
 // ============================================
-// 8. EN-TETE DU RAPPORT
+// 8. REPORT HEADER
 // ============================================
 
-let content = `# Rapport de Projet : Blog des Lauréats
+let content = `# Project Report: Blog des Lauréats
 
-> Document consolidé généré automatiquement.
+> Automatically generated consolidated document.
 
-> Date de génération : ${new Date().toISOString().split("T")[0]}
+> Generation date: ${new Date().toISOString().split("T")[0]}
 
 `;
 
 // ============================================
-// 9. COMPILATION DES CHAPITRES
+// 9. COMPILE THE CHAPTERS
 // ============================================
 
 let compteur = 0;
@@ -354,10 +356,10 @@ const includedFilesSansNumero = includedFiles.filter(
   (file) => getNumber(file) === Infinity,
 );
 
-console.log(`Fichiers detectes : ${chapters.length}`);
-console.log("\n--- DEBUT DE COMPILATION ---\n");
+console.log(`Files detected: ${chapters.length}`);
+console.log("\n--- COMPILATION START ---\n");
 
-content += "## Table de matière\n\n";
+content += "## Table of Contents\n\n";
 content += chapters
   .map(
     (item, chapterIndex) =>
@@ -371,16 +373,16 @@ chapters.forEach((chapter, index) => {
   console.log(`[${index + 1}/${chapters.length}] ${file}`);
 
   if (chapter.empty) {
-    console.log(`  + Chapitre vide : titre "${chapter.title}" genere`);
+    console.log(`  + Empty chapter: title "${chapter.title}" generated`);
   }
 
-  // Corriger et verifier les images
+  // Correct and check images
   chapter.content = processImages(chapter.content, file);
 
   content += `<a id="${getChapterAnchor(file, index)}"></a>\n\n`;
   content += chapter.content + "\n\n";
 
-  // Compter les fichiers sans numero
+  // Count files without a number
   if (getNumber(file) === Infinity) {
     fichiersSupplementaires++;
   }
@@ -390,28 +392,28 @@ chapters.forEach((chapter, index) => {
 });
 
 // ============================================
-// 10. GENERATION DU FICHIER FINAL
+// 10. GENERATE THE FINAL FILE
 // ============================================
 
 fs.writeFileSync(OUTPUT_FILE, content, "utf8");
 
 // ============================================
-// 11. RAPPORT DE COMPILATION
+// 11. COMPILATION REPORT
 // ============================================
 
 console.log("\n========================================");
-console.log("         BILAN DE COMPILATION");
+console.log("         COMPILATION SUMMARY");
 console.log("========================================");
 
-console.log(`Total des fichiers detectes : ${chapters.length}`);
-console.log(`Chapitres compiles          : ${compteur}`);
-console.log(`Chapitres vides             : ${chapitresVides}`);
-console.log(`Fichiers sans numero        : ${fichiersSupplementaires}`);
-console.log(`Images verifiees            : ${imagesVerifiees}`);
-console.log(`Images manquantes           : ${imagesManquantes.length}`);
+console.log(`Total files detected        : ${chapters.length}`);
+console.log(`Chapters compiled           : ${compteur}`);
+console.log(`Empty chapters              : ${chapitresVides}`);
+console.log(`Files without a number      : ${fichiersSupplementaires}`);
+console.log(`Images checked              : ${imagesVerifiees}`);
+console.log(`Missing images              : ${imagesManquantes.length}`);
 
 if (includedFilesSansNumero.length > 0) {
-  console.log("\n--- FICHIERS SANS NUMERO ---");
+  console.log("\n--- FILES WITHOUT A NUMBER ---");
 
   includedFilesSansNumero.forEach((file) => {
     console.log(`- ${file}`);
@@ -419,20 +421,20 @@ if (includedFilesSansNumero.length > 0) {
 }
 
 if (imagesManquantes.length > 0) {
-  console.log("\n--- IMAGES MANQUANTES ---");
+  console.log("\n--- MISSING IMAGES ---");
 
   imagesManquantes.forEach((item) => {
     console.log(`- ${item.image}`);
-    console.log(`  Chapitre : ${item.chapter}`);
+    console.log(`  Chapter: ${item.chapter}`);
   });
 }
 
 // ============================================
-// 12. RESULTAT FINAL
+// 12. FINAL RESULT
 // ============================================
 
 console.log("\n========================================");
-console.log("✓ RAPPORT GENERE AVEC SUCCES");
-console.log(`Fichier : ${path.basename(OUTPUT_FILE)}`);
-console.log("✓ Conclusion placee a la fin.");
+console.log("✓ REPORT GENERATED SUCCESSFULLY");
+console.log(`File: ${path.basename(OUTPUT_FILE)}`);
+console.log("✓ Conclusion placed at the end.");
 console.log("========================================\n");

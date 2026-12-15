@@ -1,1 +1,1 @@
-# Méthode SCRUM
+# Scrum Methodology

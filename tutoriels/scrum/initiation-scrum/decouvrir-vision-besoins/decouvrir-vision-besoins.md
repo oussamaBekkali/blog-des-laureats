@@ -1,76 +1,76 @@
-# Découvrir la Vision Produit et les User Stories : Software Project Management
+# Exploring the Product Vision and User Stories: Software Project Management
 
-## 1. Contexte & Objectif
+## 1. Context and Objective
 
-Cette fiche présente le Point de Vue (POV), la Vision Produit et les User Stories du projet **Software Project Management**. L'application permet de créer et consulter des statuts de tâches à partir d'une interface web reliée à une API PHP.
+This guide presents the Point of View (POV), Product Vision, and User Stories for the **Software Project Management** project. The application allows users to create and view task statuses through a web interface connected to a PHP API.
 
-## 2. Notions Essentielles
+## 2. Essential Concepts
 
-### 2.1 Point de Vue (POV) et Vision Produit (Product Goal)
+### 2.1 Point of View (POV) and Product Vision (Product Goal)
 
-- **Point de Vue (POV) :** décrit **pour qui** l'application est créée, **quel besoin** elle répond et **quel problème** elle résout.
-- **Vision Produit (Product Goal) :** résume en quelques phrases l'objectif final du produit et la valeur qu'il apporte à ses utilisateurs.
+- **Point of View (POV):** describes **who** the application is being created for, **what need** it meets, and **what problem** it solves.
+- **Product Vision (Product Goal):** summarizes the product's ultimate objective and the value it provides to users in a few sentences.
 
-### 2.2 User Story et critères INVEST
+### 2.2 User Stories and INVEST Criteria
 
-Une **User Story** décrit un besoin simple du point de vue de l'utilisateur :
+A **User Story** describes a simple need from the user's perspective:
 
-> « En tant que **[rôle]**, je veux **[action]** afin de **[bénéfice]**. »
+> "As a **[role]**, I want **[action]** so that **[benefit]**."
 
-Elle respecte les critères **INVEST** :
+It follows the **INVEST** criteria:
 
-- **I**ndépendante : peut être développée sans dépendre directement d'une autre User Story.
-- **N**égociable : les détails peuvent être discutés et adaptés.
-- **V**aleur : apporte un bénéfice identifiable à l'utilisateur.
-- **E**stimable : son effort peut être évalué.
-- **S**uffisamment petite (*Small*) : peut être réalisée dans un Sprint.
-- **T**estable (*Testable*) : possède des critères d'acceptation vérifiables.
+- **I**ndependent: can be developed without directly depending on another User Story.
+- **N**egotiable: details can be discussed and adjusted.
+- **V**aluable: provides an identifiable benefit to the user.
+- **E**stimable: its effort can be assessed.
+- **S**mall: can be completed in a Sprint.
+- **T**estable: has verifiable acceptance criteria.
 
-## 3. Application au projet Software Project Management
+## 3. Application to the Software Project Management Project
 
 ### POV
 
-Pour les administrateurs et les développeurs qui veulent suivre l'avancement d'un projet, Software Project Management offre un espace simple pour créer et consulter les statuts des tâches.
+For administrators and developers who want to track project progress, Software Project Management provides a simple space to create and view task statuses.
 
 ### Product Goal
 
-Permettre à chaque administrateur de centraliser les statuts de tâches dans une interface claire, puis de les rendre disponibles rapidement grâce à une API PHP.
+Enable each administrator to centralize task statuses in a clear interface and make them quickly available through a PHP API.
 
 ### User Stories
 
-#### US1 - Consulter les statuts des tâches
+#### US1 - View Task Statuses
 
-**User Story :** « En tant qu'administrateur, je veux consulter la liste des statuts de tâches afin de connaître les étapes disponibles dans le projet. »
+**User Story:** "As an administrator, I want to view the list of task statuses so that I know which stages are available in the project."
 
-- **Critères d'acceptation :**
-  - La liste affiche l'identifiant, le nom et la description de chaque statut.
-  - Lors du chargement de la page, les statuts sont récupérés depuis l'API PHP.
-  - Si l'API ne répond pas, un message d'erreur est affiché.
+- **Acceptance criteria:**
+  - The list displays the ID, name, and description of each status.
+  - When the page loads, statuses are retrieved from the PHP API.
+  - If the API does not respond, an error message is displayed.
 
-#### US2 - Ajouter un statut de tâche
+#### US2 - Add a Task Status
 
-**User Story :** « En tant qu'administrateur, je veux ajouter un nouveau statut avec son nom et sa description afin d'organiser les tâches du projet. »
+**User Story:** "As an administrator, I want to add a new status with its name and description so that I can organize the project's tasks."
 
-- **Critères d'acceptation :**
-  - Le formulaire contient les champs **name** et **description**.
-  - Les deux champs sont obligatoires dans l'interface.
-  - Après l'enregistrement, le nouveau statut est ajouté au fichier JSON.
-  - La liste est actualisée automatiquement après l'ajout.
-  - Un message de confirmation est affiché si l'opération réussit.
-  - Un message d'erreur est affiché si l'opération échoue.
+- **Acceptance criteria:**
+  - The form contains the **name** and **description** fields.
+  - Both fields are required in the interface.
+  - After saving, the new status is added to the JSON file.
+  - The list refreshes automatically after the status is added.
+  - A confirmation message is displayed if the operation succeeds.
+  - An error message is displayed if the operation fails.
 
-#### US3 - Masquer ou afficher le formulaire
+#### US3 - Show or Hide the Form
 
-**User Story :** « En tant qu'administrateur, je veux ouvrir ou fermer le formulaire d'ajout afin d'utiliser l'interface sans difficulté. »
+**User Story:** "As an administrator, I want to open or close the add form so that I can use the interface easily."
 
-- **Critères d'acceptation :**
-  - Le bouton **Nouvelle taskStatus** affiche le formulaire.
-  - Le bouton **Annuler** masque le formulaire.
-  - Quand l'utilisateur annule, les valeurs saisies sont effacées.
+- **Acceptance criteria:**
+  - The **New taskStatus** button displays the form.
+  - The **Cancel** button hides the form.
+  - When the user cancels, the entered values are cleared.
 
-## 4. Synthèse
+## 4. Summary
 
-- **POV (Point of View) :** synthèse du public cible, de son besoin et du problème rencontré.
-- **Product Goal :** objectif principal et à long terme du produit.
-- **User Story :** besoin utilisateur formulé selon le modèle rôle, action et bénéfice.
-- **Critères d'acceptation :** conditions observables qui permettent de valider qu'une User Story est terminée.
+- **POV (Point of View):** summary of the target audience, its need, and the problem it faces.
+- **Product Goal:** the product's primary long-term objective.
+- **User Story:** a user need expressed in the role, action, and benefit format.
+- **Acceptance criteria:** observable conditions used to verify that a User Story is complete.

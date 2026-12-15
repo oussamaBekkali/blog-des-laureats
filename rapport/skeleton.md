@@ -1,22 +1,22 @@
-# Rapport de Projet : Blog des Lauréats
+# Project Report: Blog des Lauréats
 
-## Table des matières
+## Table of Contents
 
-- Remerciement
+- Acknowledgments
 - Introduction
-- Contexte du projet
-- Cahier des charges
-- Méthodologie de travail
-- Méthode SCRUM
-- Design thinking
-- Planification
-- Empathie
-- Définition du problème
-- Idéation
-- Diagramme de cas d’utilisation
-- Conception
-- Diagramme de classes
-- Maquettes
-- Réalisation
+- Project Context
+- Requirements
+- Work Methodology
+- Scrum Methodology
+- Design Thinking
+- Planning
+- Empathy Map
+- Problem Definition
+- Ideation
+- Use-Case Diagram
+- Design
+- Class Diagram
+- Mockups
+- Implementation
 - Interfaces
 - Conclusion

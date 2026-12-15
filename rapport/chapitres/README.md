@@ -1,20 +1,20 @@
-# Sous-dossier des Chapitres (`rapport/chapitres/`)
+# Chapters Subdirectory (`rapport/chapitres/`)
 
-Ce sous-dossier contient les chapitres unitaires qui composent le rapport de projet.
+This subdirectory contains the individual chapters that make up the project report.
 
-## 1. Rôle du sous-dossier
+## 1. Purpose
 
-- Découper la rédaction du rapport en modules indépendants et clairs.
-- Permettre à l'apprenant de se concentrer sur un chapitre spécifique à la fois.
-- Faciliter le travail collaboratif et les revues de code/documentation.
+- Divide the report into clear, independent modules.
+- Allow the learner to focus on one chapter at a time.
+- Facilitate collaboration and code/documentation reviews.
 
-## 2. Chapitres inclus
+## 2. Included Chapters
 
-- `01-introduction.md` : Contexte, objectifs et démarche méthodologique.
-- `02-conclusion.md` : Synthèse des acquis, bilan technique et perspectives d'évolution.
+- `01-introduction.md`: Context, objectives, and methodology.
+- `02-conclusion.md`: Summary of learning, technical review, and future directions.
 
-## 3. Règle de nommage et compilation
+## 3. Naming and Compilation Rules
 
-- Nommer les fichiers avec un préfixe numérique ordonné (`01-...`, `02-...`).
-- Chaque fichier commence par un titre Markdown de niveau 1 (`# Chapitre N : ...`).
-- Le script `../concat-chapitres.js` lit automatiquement ces fichiers par ordre alphabétique pour générer le rapport consolidé `rapport-blog.md`.
+- Name files with an ordered numeric prefix (`01-...`, `02-...`).
+- Start each file with a level-one Markdown heading (`# Chapter N: ...`).
+- The `../concat-chapitres.js` script automatically reads these files in alphabetical order to generate the consolidated report `rapport-blog.md`.

@@ -1,9 +1,9 @@
 # Introduction
 
-Le **Blog des Lauréats** est un projet pédagogique réalisé dans le cadre de la formation développeur web à Solicode Tanger. Il vise à mettre en valeur les parcours professionnels des lauréats et à partager leurs expériences avec les apprenants actuels.
+The **Blog des Lauréats** is an educational project developed as part of the web development program at Solicode Tangier. It aims to showcase graduates' professional journeys and share their experiences with current learners.
 
-L'application permettra principalement de consulter les articles publiés, d'afficher le profil des auteurs et d'administrer les contenus selon les rôles attribués.
+The application will primarily allow users to browse published articles, view author profiles, and manage content according to assigned roles.
 
-Les principaux acteurs sont le lauréat, qui partage son expérience, l'apprenant, qui découvre les parcours professionnels, le formateur, qui accompagne et encadre les apprenants, le recruteur, qui consulte les profils pour évaluer les compétences, et l'administrateur, qui gère la plateforme.
+The main actors are graduates, who share their experiences; learners, who explore professional journeys; instructors, who support and guide learners; recruiters, who review profiles to assess skills; and administrators, who manage the platform.
 
-Le projet est conduit progressivement avec les méthodes Scrum et 2TUP : l'analyse fonctionnelle décrit les besoins des utilisateurs, tandis que l'analyse technique définit les choix d'architecture et les technologies.
+The project is developed incrementally using Scrum and 2TUP: functional analysis describes user needs, while technical analysis defines the architecture and technology choices.

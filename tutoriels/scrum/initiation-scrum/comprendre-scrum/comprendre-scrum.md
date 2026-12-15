@@ -1,115 +1,115 @@
-# Synthèse Agile et Scrum - Software Project Management
+# Agile and Scrum Overview - Software Project Management
 
-## 1. Agilité et Scrum
+## 1. Agile and Scrum
 
-Le développement logiciel a besoin d'une organisation pour définir les priorités, suivre l'avancement, tester tôt et gérer les changements.
+Software development needs an organizational approach to set priorities, track progress, test early, and manage change.
 
-**Agile** est une approche qui produit un logiciel par petites étapes utiles, avec des retours fréquents. **Scrum** est un cadre Agile qui organise le travail grâce à des responsabilités, des événements et des règles.
+**Agile** is an approach that delivers software in small, useful increments with frequent feedback. **Scrum** is an Agile framework that organizes work through accountabilities, events, and rules.
 
-Le projet **Software Project Management** gère des développeurs, des tâches, leurs affectations et leurs statuts. Une démarche Agile pourrait livrer d'abord l'affichage des tâches, puis la création, l'affectation et les changements de statut.
+The **Software Project Management** project manages developers, tasks, their assignments, and their statuses. An Agile approach could first deliver task display, followed by task creation, assignment, and status changes.
 
-## 2. Cycle en V et Agile
+## 2. Waterfall and Agile
 
-| Critère | Cycle en V | Agile |
+| Criterion | Waterfall | Agile |
 |---|---|---|
-| Organisation | Phases successives | Itérations courtes |
-| Feedback | Souvent tardif | Régulier à chaque revue |
-| Tests | Après plusieurs étapes | Pendant chaque Sprint |
-| Changements | Plus difficiles après validation | Priorisés pour les prochains Sprints |
-| Résultat | Produit complet à la fin | Incrément utilisable à chaque Sprint |
+| Organization | Sequential phases | Short iterations |
+| Feedback | Often delayed | Regular at each review |
+| Testing | After several stages | During each Sprint |
+| Changes | More difficult after approval | Prioritized for upcoming Sprints |
+| Outcome | Complete product at the end | Usable increment in every Sprint |
 
-Dans le projet, une approche V pourrait concevoir toute la gestion avant les tests. Agile livrerait d'abord un tableau des tâches, puis l'ajout, l'affectation et les statuts.
+In this project, a Waterfall approach might design the entire management system before testing. Agile would deliver a task board first, followed by task creation, assignment, and statuses.
 
-Les itérations courtes permettent de détecter les erreurs tôt, de montrer un résultat réel et d'ajuster les priorités avant une trop forte perte de temps.
+Short iterations make it possible to detect errors early, demonstrate a working result, and adjust priorities before too much time is lost.
 
-## 3. Les trois piliers
+## 3. The Three Pillars
 
-1. **Transparence** : les informations doivent être visibles et compréhensibles.  
-   Exemple : le tableau indique le titre, la priorité, l'échéance, le développeur et le statut.
+1. **Transparency**: information must be visible and understandable.\
+   Example: the board shows the title, priority, due date, developer, and status.
 
-2. **Inspection** : le travail est régulièrement examiné.  
-   Exemple : le Daily Scrum vérifie les tâches passées de **Pending** à **In Progress** ou **Completed**.
+2. **Inspection**: work is reviewed regularly.\
+   Example: the Daily Scrum checks which tasks have moved from **Pending** to **In Progress** or **Completed**.
 
-3. **Adaptation** : on ajuste le plan après un problème ou un changement.  
-   Exemple : si plusieurs tâches sont en retard, une tâche moins prioritaire peut sortir du Sprint.
+3. **Adaptation**: the plan is adjusted after a problem or change.\
+   Example: if several tasks are behind schedule, a lower-priority task can be removed from the Sprint.
 
-## 4. Les trois responsabilités
+## 4. The Three Accountabilities
 
-- **Product Owner** : représente les besoins, priorise le travail et maximise la valeur du produit. Dans le projet, le formateur tient ce rôle.
-- **Scrum Master** : aide à comprendre Scrum, facilite les événements et retire les obstacles. Cette personne aide aussi moi à respecter les étapes du cadre.
-- **Developers** : conçoivent, développent, testent et livrent le produit. Dans le projet individuel, je suis Developer.
+- **Product Owner**: represents needs, prioritizes work, and maximizes product value. In this project, the instructor takes this role.
+- **Scrum Master**: helps people understand Scrum, facilitates events, and removes impediments. This person also helps me follow the framework's steps.
+- **Developers**: design, develop, test, and deliver the product. In this individual project, I am the Developer.
 
-## 5. Les cinq événements
+## 5. The Five Events
 
-Le **Sprint** est un événement contenant les quatre autres événements.
+The **Sprint** is an event that contains the other four events.
 
 ### Sprint
 
-Période fixe dans laquelle l'équipe réalise un objectif. **Objectif** : produire un incrément utilisable et apprendre du résultat.  
-**Exemple** : durant une semaine, permettre de créer une tâche, choisir un développeur et afficher son statut.
+A fixed period during which the team achieves an objective. **Objective**: deliver a usable increment and learn from the outcome.\
+**Example**: over one week, enable users to create a task, choose a developer, and view its status.
 
 ### Sprint Planning
 
-Réunion de début de Sprint qui définit pourquoi le Sprint est précieux, quoi réaliser et comment.  
-**Objectif** : fixer le Sprint Goal, sélectionner le Sprint Backlog et planifier.  
-**Exemple** : préparer le formulaire, l'enregistrement, l'affichage et les tests.
+A meeting at the start of a Sprint that defines why the Sprint is valuable, what to deliver, and how to do it.\
+**Objective**: establish the Sprint Goal, select the Sprint Backlog, and plan the work.\
+**Example**: prepare the form, data storage, display, and tests.
 
 ### Daily Scrum
 
-Courte réunion quotidienne pour inspecter les progrès vers le Sprint Goal et adapter le plan.  
-**Exemple** : « Hier, j'ai affiché les statuts. Aujourd'hui, je relie le formulaire au backend. Je suis bloqué par la connexion PHP/MySQL. »
+A short daily meeting to inspect progress toward the Sprint Goal and adapt the plan.\
+**Example**: "Yesterday, I displayed the statuses. Today, I'm connecting the form to the backend. I'm blocked by the PHP/MySQL connection."
 
 ### Sprint Review
 
-Réunion de fin de Sprint avec les parties prenantes pour examiner le résultat.  
-**Objectif** : recueillir des réactions et adapter le Product Backlog.  
-**Exemple** : présenter une tâche créée avec son développeur et son statut au formateur.
+An end-of-Sprint meeting with stakeholders to review the outcome.\
+**Objective**: gather feedback and adapt the Product Backlog.\
+**Example**: show the instructor a task with its assigned developer and status.
 
-### Sprint Rétrospective
+### Sprint Retrospective
 
-Réunion de fin de Sprint pour améliorer le travail.  
-**Objectif** : retenir une amélioration concrète.  
-**Exemple** : décider de tester chaque fonction dès sa réalisation au lieu d'attendre la fin.
+A meeting at the end of a Sprint to improve how the work is done.\
+**Objective**: identify one concrete improvement.\
+**Example**: decide to test each feature as soon as it is implemented rather than waiting until the end.
 
-## 6. Exemple complet proposé
+## 6. Proposed End-to-End Example
 
-Ce scénario n'est pas une pratique déjà appliquée dans le dépôt.
+This scenario is not a practice already implemented in the repository.
 
-Le projet confirme les entités **Developer**, **Task** et **TaskStatus**, les champs titre, description, priorité, date, échéance, développeur et statut, ainsi que les statuts **Pending**, **In Progress** et **Completed**.
+The project defines the **Developer**, **Task**, and **TaskStatus** entities; the title, description, priority, date, due date, developer, and status fields; and the **Pending**, **In Progress**, and **Completed** statuses.
 
-**Besoin du Product Owner :** créer une tâche, choisir un développeur et un statut, puis afficher la tâche.
+**Product Owner's need:** create a task, choose a developer and a status, then display the task.
 
-**Sprint Goal :** « Permettre de créer une tâche, lui affecter un développeur et un statut, puis l'afficher dans le tableau. »
+**Sprint Goal:** "Enable users to create a task, assign a developer and a status to it, and display it on the board."
 
-**Sprint Backlog :**
+**Sprint Backlog:**
 
-1. Compléter le formulaire.
-2. Connecter PHP/MySQL ou le JSON.
-3. Enregistrer les données.
-4. Afficher la tâche.
-5. Tester les cas principaux.
+1. Complete the form.
+2. Connect PHP/MySQL or JSON.
+3. Save the data.
+4. Display the task.
+5. Test the main scenarios.
 
-**Développement :** je crée les champs, valide les données obligatoires, puis relie l'enregistrement à l'affichage.
+**Development:** I create the fields, validate required data, and connect saving to the display.
 
-**Test :** une tâche sans titre doit être refusée ; un développeur et un statut doivent être visibles ; les données doivent être enregistrées.
+**Test:** a task without a title must be rejected; a developer and status must be visible; and the data must be saved.
 
-**Daily Scrum :** chaque jour, je vérifie ce qui est terminé, mes prochaines actions et mes blocages.
+**Daily Scrum:** every day, I review what is complete, my next actions, and any impediments.
 
-**Sprint Review :** je crée une tâche « High », choisis un développeur, sélectionne « Pending » et la montre dans le tableau. Le formateur peut demander une adaptation pour le Sprint suivant.
+**Sprint Review:** I create a "High" priority task, choose a developer, select "Pending," and show it on the board. The instructor can request an adjustment for the next Sprint.
 
-**Sprint Rétrospective :** je choisis une amélioration, par exemple tester chaque fonction immédiatement.
+**Sprint Retrospective:** I choose one improvement, such as testing each feature immediately.
 
-**Incrément :** une tâche peut être créée, affectée, enregistrée et consultée avec son statut, même si d'autres fonctions restent à développer.
+**Increment:** a task can be created, assigned, saved, and viewed with its status, even while other features remain to be developed.
 
-## 7. Glossaire
+## 7. Glossary
 
-- **Agile** : approche basée sur des livraisons courtes, des retours réguliers et l'adaptation.
-- **Scrum** : cadre Agile avec responsabilités, événements et piliers.
-- **Sprint** : période fixe qui vise un objectif et produit un incrément.
-- **Sprint Goal** : raison principale pour laquelle le Sprint a de la valeur.
-- **Product Backlog** : liste ordonnée des besoins du produit.
-- **Sprint Backlog** : éléments sélectionnés pour le Sprint et plan prévu.
-- **Incrément** : résultat utilisable obtenu à la fin du Sprint.
-- **Product Owner** : responsabilité chargée des besoins, priorités et valeur.
-- **Scrum Master** : responsabilité chargée de faciliter Scrum et retirer les obstacles.
-- **Definition of Done (DoD)** : accord indiquant les conditions pour considérer un travail terminé.
+- **Agile**: an approach based on short deliveries, regular feedback, and adaptation.
+- **Scrum**: an Agile framework with accountabilities, events, and pillars.
+- **Sprint**: a fixed period with an objective that produces an increment.
+- **Sprint Goal**: the primary reason the Sprint is valuable.
+- **Product Backlog**: an ordered list of product needs.
+- **Sprint Backlog**: the items selected for the Sprint and the plan for delivering them.
+- **Increment**: a usable outcome produced at the end of a Sprint.
+- **Product Owner**: the accountability for product needs, priorities, and value.
+- **Scrum Master**: the accountability for facilitating Scrum and removing impediments.
+- **Definition of Done (DoD)**: an agreement that defines the conditions for considering work complete.

@@ -1,7 +1,7 @@
 {
   "name": "rapport-blog-laureats",
   "version": "1.0.0",
-  "description": "Compilation modulaire du rapport de projet pour le Blog des laureats",
+  "description": "Modular compilation of the project report for the Blog des Laureats",
   "main": "concat-chapitres.js",
   "scripts": {
     "build": "node concat-chapitres.js"

@@ -1,73 +1,73 @@
-# Note de Cadrage — Blog des Lauréats
+# Project Brief — Blog des Lauréats
 
-**Projet :** Blog des Lauréats  
-**Établissement :** Solicode Tanger  
-**Référent pédagogique :** ESSARRAJ Fouad  
-**Product Owner :** Groupe 1
+**Project:** Blog des Lauréats\
+**Institution:** Solicode Tangier\
+**Academic Supervisor:** ESSARRAJ Fouad\
+**Product Owner:** Group 1
 
-## 1. Contexte et Enjeux
+## 1. Context and Challenges
 
-Le Blog des Lauréats est une plateforme web destinée à valoriser les parcours professionnels des anciens apprenants de Solicode.
+The Blog des Lauréats is a web platform designed to showcase the professional journeys of Solicode graduates.
 
-Elle permettra de centraliser les témoignages, les expériences et les réalisations des lauréats afin de faciliter le partage de connaissances entre les différentes promotions et de renforcer la visibilité de la communauté.
+It will centralize graduates' testimonials, experiences, and achievements to facilitate knowledge sharing across cohorts and strengthen the community's visibility.
 
-## 2. Objectif Stratégique SMART
+## 2. SMART Strategic Objective
 
-Concevoir et développer une plateforme web responsive permettant aux lauréats de partager leurs expériences professionnelles, aux visiteurs de consulter les articles et les profils, et aux administrateurs de gérer les publications.
+Design and develop a responsive web platform that enables graduates to share their professional experiences, visitors to browse articles and profiles, and administrators to manage publications.
 
-- **Spécifique (S) :** proposer des espaces de consultation, de contribution et d'administration.
-- **Mesurable (M) :** valider les fonctionnalités à travers des tests et des critères d'acceptation définis dans le Product Backlog.
-- **Atteignable (A) :** organiser le développement en sprints Scrum.
-- **Réaliste (R) :** utiliser Laravel, MySQL, Blade, Tailwind CSS, Preline UI et Alpine.js.
-- **Temporel (T) :** livrer un MVP fonctionnel à la fin du cycle de développement.
+- **Specific (S):** provide areas for browsing, contributing, and administration.
+- **Measurable (M):** validate features through tests and acceptance criteria defined in the Product Backlog.
+- **Achievable (A):** organize development into Scrum sprints.
+- **Realistic (R):** use Laravel, MySQL, Blade, Tailwind CSS, Preline UI, and Alpine.js.
+- **Time-bound (T):** deliver a functional MVP by the end of the development cycle.
 
-## 3. Périmètre du Projet
+## 3. Project Scope
 
-### In-Scope — Fonctionnalités incluses
+### In Scope — Included Features
 
-- Consultation et recherche des articles.
-- Filtrage par catégories.
-- Consultation des profils des lauréats.
-- Authentification et gestion des profils.
-- Création, modification et soumission des articles.
-- Administration des utilisateurs, catégories et publications.
-- Modération et gestion des statuts des articles.
+- Browsing and searching articles.
+- Filtering by category.
+- Viewing graduate profiles.
+- Authentication and profile management.
+- Creating, editing, and submitting articles.
+- Managing users, categories, and publications.
+- Moderating articles and managing their statuses.
 
-### Out-of-Scope — Fonctionnalités exclues
+### Out of Scope — Excluded Features
 
-- Messagerie instantanée.
-- Paiement et abonnements en ligne.
-- Applications mobiles natives.
-- Réseau social complexe.
-- Recommandations par intelligence artificielle.
-- Synchronisation avec des plateformes externes.
+- Instant messaging.
+- Online payments and subscriptions.
+- Native mobile applications.
+- A complex social network.
+- AI-powered recommendations.
+- Synchronization with external platforms.
 
-Toute modification du périmètre devra être validée par le Product Owner.
+Any change to the scope must be approved by the Product Owner.
 
-## 4. Parties Prenantes
+## 4. Stakeholders
 
-- **Product Owner — Groupe 1 :** recueillir les besoins, définir les priorités et valider les fonctionnalités.
-- **Équipe de développement :** concevoir, développer et tester la plateforme.
-- **Visiteurs :** consulter les articles et découvrir les lauréats.
-- **Lauréats contributeurs :** partager leurs parcours et leurs expériences professionnelles.
+- **Product Owner — Group 1:** gather requirements, set priorities, and validate features.
+- **Development Team:** design, develop, and test the platform.
+- **Visitors:** browse articles and discover graduates.
+- **Graduate Contributors:** share their journeys and professional experiences.
 
-## 5. Contraintes et Facteurs Clés de Succès
+## 5. Constraints and Critical Success Factors
 
-**Contraintes techniques :** Laravel, MySQL, Blade, Tailwind CSS, Preline UI et Alpine.js.
+**Technical constraints:** Laravel, MySQL, Blade, Tailwind CSS, Preline UI, and Alpine.js.
 
-**Contraintes organisationnelles :** respect des sprints, des priorités et des délais de validation.
+**Organizational constraints:** adhere to sprint schedules, priorities, and validation deadlines.
 
-**Contraintes réglementaires :** protection des données personnelles conformément à la loi marocaine 09-08 et aux obligations applicables.
+**Regulatory constraints:** protect personal data in accordance with Moroccan Law 09-08 and applicable requirements.
 
-**Accessibilité :** interface responsive, navigation au clavier, contrastes adaptés et HTML sémantique, en référence aux WCAG 2.2.
+**Accessibility:** responsive interface, keyboard navigation, appropriate contrast, and semantic HTML, with reference to WCAG 2.2.
 
-**Facteurs clés de succès :** simplicité d'utilisation, qualité des contenus, fluidité de la modération et sécurité de la plateforme.
+**Critical success factors:** ease of use, content quality, smooth moderation, and platform security.
 
-## 6. Risques et Stratégies d'Atténuation
+## 6. Risks and Mitigation Strategies
 
-| Risques                      | Stratégies d'atténuation                                       |
-| ---------------------------- | -------------------------------------------------------------- |
-| Indisponibilité des contenus | Anticiper la collecte et prévoir des données de démonstration. |
-| Retard des sprints           | Prioriser et décomposer les tâches.                            |
-| Évolution du périmètre       | Faire valider les changements par le Product Owner.            |
-| Problèmes de sécurité        | Protéger les accès et contrôler les autorisations.             |
+| Risks                         | Mitigation Strategies                                                |
+| ----------------------------- | -------------------------------------------------------------------- |
+| Content unavailability        | Plan collection in advance and prepare sample data.                  |
+| Sprint delays                 | Prioritize and break down tasks.                                     |
+| Scope changes                 | Have changes approved by the Product Owner.                          |
+| Security issues               | Protect access and control permissions.                              |

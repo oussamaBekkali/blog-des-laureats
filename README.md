@@ -1,87 +1,87 @@
-# Blog des Lauréats - Projet d'Imitation Niveau 3
+# Blog des Lauréats - Level 3 Imitation Project
 
-## 1. Description du projet
+## 1. Project Description
 
-Le Blog des Lauréats est une application web conçue pour la communauté de Solicode Tanger.
-Les lauréats peuvent rédiger, publier et administrer leurs articles professionnels.
-Les apprenants actuels de Solicode peuvent consulter et lire ces retours d'expérience. L'application est déployée et accessible en ligne sur Internet.
-
----
-
-## 2. Contexte et Objectifs
-
-### Contexte général
-
-- **Établissement** : Solicode Tanger.
-- **Promotion** : Niveau 3 - Développement Web et Mobile.
-- **Formateur référent** : ESSARRAJ Fouad.
-
-### Démarche pédagogique : Méthode par imitation
-
-Ce projet s'appuie sur la méthode par imitation pour guider l'apprenant pas à pas de A à Z :
-
-- **Tutoriels** : Guides complets détaillant les étapes et les résultats attendus.
-- **UA-Lab** : Laboratoires d'apprentissage guidés pour maîtriser les bases théoriques et pratiques.
-- **Lab** : Recherche autonome d'une solution technique validée par le formateur.
-- **Veille technologique** : Découverte et intégration de nouveaux outils ou composants.
-- **Tâches** : Actions pratiques d'ingénierie et d'organisation Scrum.
-
-### Composants pédagogiques (Approche Par Compétences - APC)
-
-- **Domaine de compétence** : Regroupement thématique des compétences du référentiel.
-- **Unité d'apprentissage (UA)** :
-  - **UA-Tuto** : Unité basée sur des tutoriels pas-à-pas.
-  - **UA-Lab** : Unité pratique guidée par le formateur.
-  - **UA-tâche** : Unité regroupant les tâches récurrentes de gestion Scrum à chaque sprint.
+The Blog des Lauréats is a web application created for the Solicode Tangier community.
+Graduates can write, publish, and manage their professional articles.
+Current Solicode learners can browse and read these first-hand accounts. The application is deployed and accessible online.
 
 ---
 
-## 3. Stack technique et Architecture
+## 2. Context and Objectives
 
-- **Framework Backend** : Laravel 13 (PHP).
-- **Architecture logicielle** : Architecture 3tier ,MVC .
-- **Frontend & Vues** : Gabarits Blade responsives, HTML5, CSS3, JavaScript ,Alpinejs,Tailwaind ,Preline .
-- **Base de données** : MySQL.
-- **Modélisation** : Diagramme de contexte et cas d'utilisation avec Mermaid.
-- **Gestion de versions & Outils** : Git et GitHub CLI (`gh`).
-- **Intelligence Artificielle & Automatisation** : Agent Antigravity (Skills natifs et règles Always-On) Github(Skills natifs et règles Always-On).
-- **Documentation et Présentations** : Markdown standard et Marp.
-- **Sécurite** : autorisation alpine,authentication laravel.
+### General Context
 
----
+- **Institution**: Solicode Tangier.
+- **Cohort**: Level 3 - Web and Mobile Development.
+- **Lead instructor**: ESSARRAJ Fouad.
 
-## 4. Organisation des dossiers
+### Teaching Approach: Learning by Imitation
 
-- [.agents/](./.agents/) : Configuration native de l'Agent IA (règles permanentes et skills outillés avec leurs missions).
-- [docs/](./docs/) : Documentation libre, recherches et veilles technologiques personnelles.
-- [flux-travail/](./flux-travail/) : Référentiel méthodologique et suivi des étapes de réalisation du projet.
-- [issues/](./issues/) : Gestion et suivi des tâches et user stories du projet.
-- [tutoriels/](./tutoriels/) : Restitution des tutoriels et ateliers pratiques organisés par domaine.
-- [presentations/](./presentations/) : Diaporamas Marp du projet et des restitutions de sprints.
-- [rapport/](./rapport/) : Rapport modulaire du projet, chapitres et script de compilation Node.js.
-- [sprints/](./sprints/) : Planification Scrum des sprints et suivi de la branche active.
+This project uses a learning-by-imitation approach to guide learners step by step from start to finish:
 
----
+- **Tutorials**: Complete guides detailing the steps and expected outcomes.
+- **UA-Lab**: Guided learning labs for mastering theoretical and practical fundamentals.
+- **Lab**: Independent research into a technical solution validated by the instructor.
+- **Technology Watch**: Exploration and integration of new tools or components.
+- **Tasks**: Practical engineering and Scrum organization activities.
 
-## 5. Méthodologie de développement
+### Learning Components (Competency-Based Approach - CBA)
 
-Le projet intègre les meilleures pratiques de l'ingénierie logicielle :
-
-- **Agile / Scrum** : Découpage par sprints, réunions quotidiennes et revues de sprint.
-- **Processus 2TUP** : Séparation claire entre la branche fonctionnelle et la branche technique.
-- **Design Thinking** : Conception centrée sur les besoins réels des utilisateurs.
-- **Modélisation UML** : Schémas de cas d'utilisation, diagrammes de classes et de séquences.
+- **Competency Area**: A thematic grouping of competencies from the framework.
+- **Learning Unit (UA)**:
+  - **UA-Tuto**: A unit based on step-by-step tutorials.
+  - **UA-Lab**: A practical unit guided by the instructor.
+  - **UA-tâche**: A unit grouping recurring Scrum management tasks for each sprint.
 
 ---
 
-## 6. Démarrage rapide
+## 3. Technology Stack and Architecture
 
-### Prérequis
+- **Backend Framework**: Laravel 13 (PHP).
+- **Software Architecture**: Three-tier architecture, MVC.
+- **Frontend and Views**: Responsive Blade templates, HTML5, CSS3, JavaScript, Alpine.js, Tailwind CSS, and Preline.
+- **Database**: MySQL.
+- **Modeling**: Context and use-case diagrams with Mermaid.
+- **Version Control and Tools**: Git and GitHub CLI (`gh`).
+- **Artificial Intelligence and Automation**: Antigravity agent (native skills and always-on rules) and GitHub (native skills and always-on rules).
+- **Documentation and Presentations**: Standard Markdown and Marp.
+- **Security**: Alpine authorization and Laravel authentication.
 
-- Git installé sur votre machine.
-- GitHub CLI (`gh`) configuré et authentifié.
+---
 
-### Cloner le projet
+## 4. Directory Structure
+
+- [.agents/](./.agents/): Native AI agent configuration (persistent rules and task-oriented skills).
+- [docs/](./docs/): General documentation, research, and personal technology watch.
+- [flux-travail/](./flux-travail/): Methodological framework and tracking of the project's implementation stages.
+- [issues/](./issues/): Project task and user story management and tracking.
+- [tutoriels/](./tutoriels/): Tutorials and practical workshops organized by subject area.
+- [presentations/](./presentations/): Marp slide decks for the project and sprint reviews.
+- [rapport/](./rapport/): Modular project report, chapters, and Node.js compilation script.
+- [sprints/](./sprints/): Scrum sprint planning and active-branch tracking.
+
+---
+
+## 5. Development Methodology
+
+The project incorporates software engineering best practices:
+
+- **Agile / Scrum**: Work organized into sprints, daily meetings, and sprint reviews.
+- **2TUP Process**: Clear separation between the functional and technical branches.
+- **Design Thinking**: Design centered on users' actual needs.
+- **UML Modeling**: Use-case diagrams, class diagrams, and sequence diagrams.
+
+---
+
+## 6. Quick Start
+
+### Prerequisites
+
+- Git installed on your machine.
+- GitHub CLI (`gh`) configured and authenticated.
+
+### Clone the Project
 
 ```bash
 git clone https://github.com/oussamaBekkali/blog-des-laureats.git

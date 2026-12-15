@@ -1,9 +1,9 @@
-Cette section présente les différentes technologies choisies pour développer le projet ainsi que leur utilité :
+This section presents the technologies selected for the project and explains their purpose:
 
-- PHP 8.5 & Laravel 13 : Ils assurent le fonctionnement de la partie serveur. Ils traitent les requêtes des utilisateurs, exécutent la logique métier et génèrent les pages HTML ou les réponses JSON.
-- MySQL 8.0 : Il permet de stocker et de gérer les données du projet, notamment les articles, les catégories, les tags et les comptes utilisateurs.
-- Tailwind CSS v4 & Preline UI : Ils facilitent la création de l'interface graphique en proposant des outils de mise en page et des composants adaptables aux ordinateurs comme aux appareils mobiles.
-- Alpine.js : Il apporte du dynamisme aux pages grâce à des fonctionnalités interactives comme les menus, les filtres et la recherche rapide, sans nécessiter le rechargement complet de la page.
-- Sécurité Laravel & Sanctum : Ils prennent en charge la protection de l'application, notamment l'authentification, la gestion des rôles et des autorisations (Policies, Gates et Enum UserRole), ainsi que la gestion des jetons d'accès à l'API.
-- PHPUnit : Il sert à exécuter des tests automatisés afin de contrôler le bon fonctionnement des fonctionnalités et de détecter les éventuelles erreurs.
-- Git : Il assure le suivi des modifications du code, conserve les différentes versions du projet et facilite le travail collaboratif entre les développeurs.
+- PHP 8.5 and Laravel 13: They power the server side. They process user requests, execute business logic, and generate HTML pages or JSON responses.
+- MySQL 8.0: It stores and manages project data, including articles, categories, tags, and user accounts.
+- Tailwind CSS v4 and Preline UI: They simplify interface development with layout utilities and components that adapt to desktop and mobile devices.
+- Alpine.js: It adds interactivity to pages through features such as menus, filters, and quick search without requiring a full page reload.
+- Laravel Security and Sanctum: They help protect the application, including authentication, role and permission management (Policies, Gates, and the UserRole enum), and API access-token management.
+- PHPUnit: It runs automated tests to verify that features work correctly and to detect potential errors.
+- Git: It tracks code changes, maintains different project versions, and supports collaboration among developers.
