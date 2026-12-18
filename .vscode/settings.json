@@ -1,0 +1,10 @@
+{
+  "hide-files.files": [],
+  "phpunit.php": "C:\\php_8.5\\php.exe",
+  "phpunit.phpunit": "${workspaceFolder}/realisation-globale/src/vendor/bin/phpunit",
+  "phpunit.args": [
+    "-c",
+    "${workspaceFolder}/realisation-globale/src/phpunit.xml"
+  ],
+  "phpunit.saveBeforeTest": true
+}

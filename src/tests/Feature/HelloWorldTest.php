@@ -11,7 +11,8 @@ class HelloWorldTest extends TestCase
         $response = $this->get('/hello');
 
         $response->assertStatus(200);
-
         $response->assertSee('Blog des Lauréats — Hello World');
+        $response->assertSee('Laravel ' . app()->version());
+        $response->assertSee('PHP ' . PHP_VERSION);
     }
 }
