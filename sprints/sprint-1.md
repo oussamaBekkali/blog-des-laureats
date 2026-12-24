@@ -29,6 +29,11 @@ Chaque commit ci-dessous ferme l'Issue correspondante grâce à `Closes #<numér
 
 ### Conception — UML et ADR-01
 
+- Diagrammes Sprint 1 :
+  - [Diagramme de contexte — Itération 1](../docs/analyse/diagramme-contexte-iteration-1.md)
+  - [Diagramme de cas d'utilisation — Itération 1](../docs/analyse/diagramme-cas-utilisation-iteration-1.md)
+  - [Diagramme de classes — Itération 1](../docs/conception/diagramme-classes-iteration-1.md)
+  - [Diagramme de séquence — Lecture d'article — Itération 1](../docs/conception/sequence-lecture-article-iteration-1.md)
 - Issue [#5 — Model the article-reading flow](https://github.com/oussamaBekkali/blog-des-laureats/issues/5) : produire les diagrammes de cas d'utilisation, de classes et de séquence du parcours de lecture, y compris le cas d'article indisponible.  
   Commit : `docs(US-01): model article reading flow (Closes #5)`
 - Issue [#6 — Record ADR-01](https://github.com/oussamaBekkali/blog-des-laureats/issues/6) : documenter les décisions techniques et les choix restant à valider, en respectant l'architecture Contrôleur → Service.  
